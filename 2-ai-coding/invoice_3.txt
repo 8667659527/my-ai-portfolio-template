@@ -1,0 +1,16 @@
+From: billing@example.com
+To: sara@example.com
+Subject: Invoice INV-2026-003 for GreenLeaf Foods
+
+Dear Sara Thomas,
+
+Please find the invoice details for GreenLeaf Foods below.
+
+Service: Label design
+Invoice number: INV-2026-003
+Total amount due: INR 9,200
+Due date: 31 December 2026
+
+Regards,
+Accounts Team
+(Sample data for testing)

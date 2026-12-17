@@ -1,0 +1,16 @@
+From: billing@example.com
+To: arjun@example.com
+Subject: Invoice INV-2026-002 for BlueKite Logistics
+
+Dear Arjun Mehta,
+
+Please find the invoice details for BlueKite Logistics below.
+
+Service: Cloud hosting, quarterly
+Invoice number: INV-2026-002
+Total amount due: INR 42,750
+Due date: 31 December 2026
+
+Regards,
+Accounts Team
+(Sample data for testing)

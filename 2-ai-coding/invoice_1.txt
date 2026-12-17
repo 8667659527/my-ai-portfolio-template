@@ -1,0 +1,16 @@
+From: billing@example.com
+To: priya@example.com
+Subject: Invoice INV-2026-001 for Lotus Textiles Pvt Ltd
+
+Dear Priya Raman,
+
+Please find the invoice details for Lotus Textiles Pvt Ltd below.
+
+Service: Website maintenance
+Invoice number: INV-2026-001
+Total amount due: INR 18,500
+Due date: 31 December 2026
+
+Regards,
+Accounts Team
+(Sample data for testing)
